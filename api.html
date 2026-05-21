@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <button class="cnopcka"></button>
+    <script>
+        let cnopca = document.querySelector(".cnopcka")
+        cnopca.addEventListener("click",function(){
+            fetch("https://api.thecatapi.com/v1/images/search")
+            .then(function(info){
+                return info.json()
+                console.log(info)
+            })
+            .then(function(info){
+                console.log(info[0])
+                let img = document.createElement("img")
+                img.src=info[0].url
+                let body = document.querySelector("body")
+                body.appendChild(img)
+                img.style.width = "200px"
+                img.style.height = "200px"
+                
+            })
+        })
+
+        
+
+    </script>
+</body>
+</html>

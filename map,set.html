@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        // let qqq = new Map()
+        // qqq.set(1,2)                    //работает как push
+        // qqq.set("Привет","Пока")
+        // qqq.set("Вася","Дима")
+        // // qqq.delete("Вася")              //удаляет Васю и Диму
+        // // qqq.clear()                       // Полностью удаляет
+        // // console.log(qqq.get(1))             // выводит по ключу значение
+        // // console.log(qqq.has(10))             // проверяет есть ли элемент
+        // // console.log(qqq.size)                   // работает как length
+
+
+
+        // let qqq = new Map()
+        // qqq.set(1,2)                    
+        // qqq.set("Привет","Пока")
+        // qqq.set("Вася","Дима")
+        // for(let n of qqq.keys()){
+        //     console.log(n)
+        // }
+        // let q = {Name:"Вася",Age:10}
+        // let z = new Map(Object.entries(q))
+        // console.log(z)
+
+        // let asd = [["Петя","Гоша"],["Ника","Настя"]]        
+        // let qwe = Object.fromEntries(asd)                   //превращает из массива в объект
+        // console.log(qwe)
+
+        // let nnn = new Set()                                     // структура уникальных значений 
+        // let x = {Name:"Вася"}
+        // let zzzz = {Name:"Дима"}
+        // let jjj = {Name:"Никита"}
+        // nnn.add(x)
+        // nnn.add(zzzz)                                   //add добавляет как push но один элемент 
+        // nnn.add(jjj)
+        // nnn.add(x)
+        // nnn.add(zzzz)
+        // nnn.add(jjj)
+        // console.log(nnn)
+
+        // let zzz = new Set(["Машина","Вертолет","Автобус"])
+        // // for(let n of zzz){
+        // //     console.log(n)
+        // // }
+        // zzz.forEach(element => {
+        //     console.log(element)
+        // // });
+        // var arr = ["php", "php", "css", "css",
+        // "script", "script", "html", "html", "java"
+        // ]
+        // let nnn = []
+        // let asd = new Set()
+        // for(let n in arr){
+        //     asd.add(arr[n])
+
+        // }
+        // console.log(asd)
+        // for(let zzz of asd){
+        //     nnn.push(zzz)
+        // }
+        // console.log(nnn)
+
+        //zadanie 1
+        // let students = new Map()
+        // students.set("Вася", 10)
+        // students.set("Петя", 8)
+        // students.set("Маша", 9)
+        // students.delete("Вася")
+        // console.log(students)
+        // console.log(students.get("Петя"))
+        // console.log(students.has("Маша"))
+        // console.log(students.size)
+
+
+        // zadanie 2
+
+// let products = new Map()
+// products.set("Телефон", 500)
+// products.set("Ноутбук", 1200)
+// products.set("Мышка", 50)
+//  for (let [key, value] of products) {
+//   console.log(key, value)
+//  }
+
+//zadanie 3
+// let user = { name: "Иван", age: 25, city: "Москва" }
+// let userMap = new Map(Object.entries(user))
+// console.log( userMap)
+// for (let key of userMap.keys()) {
+//   console.log(key)
+// }
+
+// zadanie 4
+// let data = [["name", "Анна"], ["age", 22], ["city", "Киев"]]
+// let o = Object.fromEntries(data)
+// console.log( o)
+
+// //zadanie5
+// let arr = ["html", "css", "html", "js", "css", "react"]
+// let ns = new Set(arr)
+// console.log(ns)
+// let na = []
+
+// for (let value of ns) {
+//   na.push(value)
+// }
+
+// console.log(na)
+
+//zadanie 6
+// let users = new Map()
+// users.set(1, "Вася")
+// users.set(2, "Петя")
+// users.set(3, "Маша")
+//  users.delete(1)
+// users.forEach((name, id) => {
+//   console.log(id, name)
+// })
+// console.log(users.has(2))
+// users.forEach((name, id) => {
+//   console.log(id, name)
+// // })
+
+// let x = {password:123}
+// // let m = new WeakMap()
+// // m.set(x,"Привет")
+// // console.log(m)
+
+// let cache = new WeakMap()
+// function proces123(object){
+//     if (!cache.has(object)){
+//         let n = object
+//         cache.set(object,n)
+
+//     }
+//     return cache.get(object)
+// }
+//     let exa = proces123(x)
+//     let exa2 = proces123(x)
+//     // x = null
+//     console.log(cache)
+
+// let q = {password:123}
+// let z = {password:12345}
+// let y = {password:1234586}
+// let qqq = new WeakSet()
+// // qqq.add(q)
+// // qqq.add(z)
+// // qqq.add(y)
+// // z = null
+// // console.log(qqq)
+
+// let ghj = [{Текст:"Привет",Имя:"Петя"},{Текст:"Пока",Имя:"Дима"},{Текст:"Хэллоу",Имя:"Никита"}]
+// // let lll = confirm()
+// ghj.forEach(element => {
+//     let zzz = confirm()
+//     if(zzz==true){
+//         qqq.add(element)
+//     }
+
+// });
+// ghj = null
+// console.log(qqq)
+
+// //zadanie 1
+
+// const user = { name: "Alex" }
+// const l = new WeakMap
+// l.set(user,"online")
+// console.log(l.get(user))
+
+//zadanie 2
+
+// const player = { id: 1 }
+// const p = new WeakSet()
+// p.add(player)
+// console.log(p.has(player))
+// const player2 = { id: 2 }
+// console.log(p.has(player2))
+
+
+
+
+
+    </script>
+    
+</body>
+</html>

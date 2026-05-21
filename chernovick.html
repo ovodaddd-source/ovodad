@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    /* #p {
+        background-color: blue;
+    }
+
+        div{
+            width: 50vw ;
+            height: 50vw ;
+            background-color : green; 
+            
+        }
+        body{
+            background-color: red ;
+            width: 100vh;
+            height: 100vh;
+        } */
+           #p {
+        background-color: blue;
+    }
+
+        .box{
+               width: 100px;
+        height: 100px;
+        background-color: gray;
+        cursor: pointer;
+        }
+        body{
+          
+              display: flex;
+       
+        }
+</style>
+
+</head>
+<body>
+
+<div class="box"></div>
+<div class="box"></div>
+<div class="box"></div>
+
+<!-- <div id="box">нажми</div> --> 
+
+<script>
+
+
+  let boxes = document.querySelectorAll(".box")
+
+    // boxes.forEach(box,function (box) {
+    //     box.addEventListener("click", () => {
+
+    //         boxes.forEach(b => {
+    //             b.style.backgroundColor = "gray"
+    //         });
+
+    //         box.style.backgroundColor = "red"
+    //     })
+    // })
+    let result = ["red","black","green"]
+    let z = parseInt(Math.random()*3)
+    for(i=0;i<boxes.length;i++){
+        z = parseInt(Math.random()*3)
+        boxes[i].style.backgroundColor =result[z]
+
+
+
+    }
+    console.log(result[z])
+
+
+
+
+    // let div = document.getElementById("box")
+
+    
+    // div.addEventListener("click", function(){
+    //     div.textContent = "нажал"
+    //     div.style.backgroundColor = getRandomColor()
+    // })
+
+
+    // div.addEventListener("mouseenter", function(){
+    //            div.style.cursor = "pointer"
+    //     div.style.border = "5px solid black"
+    // })  
+        
+
+
+    // div.addEventListener("mouseleave", function()  {
+    //     div.style.border = "none"
+
+    // })
+
+
+    //zadanie 2
+
+
+
+    
+
+ 
+
+
+</script>
+
+
+</head>
+<body>
+    
+</body>
+</html>

@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #Установите_Яндекс{
+            display: flex;
+            flex-direction: row;
+
+        }
+        #Установите_Яндекс img{
+            width: 2vw;
+            height: 2vw;
+            cursor:pointer
+        }
+        .herd{
+            width:  90vw;
+            height: 5vh;
+            display: flex;
+
+            
+            justify-content: flex-end;
+
+
+
+        }
+
+        body{
+            width: 100vw;
+            height: 100vh;
+            padding: 5%;
+            margin: 5px;
+            overflow: hidden;
+        }
+
+        #ярлык_клевер img{
+            width: 1.5vw;
+            height: 1.5vw;
+            cursor:pointer
+
+        }
+        #ярлык_плюс img{
+            width: 3vw;
+            height: 3vw;
+            cursor:pointer
+        
+        }
+        #ярлык_плюс{
+              display: flex;
+            flex-direction: row
+        }
+         #сердечко img{
+            width: 3vw;
+            height: 3vw;
+            cursor:pointer
+
+        }
+        #сердечко{
+            display: flex;
+            flex-direction: row
+        }
+        #вход img{
+            width: 7vw;
+            height: 3vw;
+            cursor:pointer
+
+        }
+        #бургер img{
+            width: 3vw;
+            height: 3vw;
+            cursor:pointer
+
+        }
+        #бургер  {
+            display: flex;
+            flex-direction: row
+        }
+
+        .iner_catalog img {
+            display: flex;
+            flex-direction: row;
+             cursor:pointer;
+
+        }
+        .catalog{
+             display: flex;
+            flex-direction: row;
+            align-items: center;
+            margin-left: calc(50vw - 250px)
+
+        }
+        .main{
+            display: flex;
+            flex-direction: column;
+        }
+        .Поиск::placeholder {
+            font-size: medium;
+            text-align: center;
+            color: white;
+        }
+        .Поиск{
+            display: flex;
+            align-items: center;
+             justify-content: center;
+              text-align: center;
+            line-height: 2.5vh;
+            padding: 0 100px;
+            box-sizing: border-box;
+            background-color: rgb(209, 209, 208) ;
+            width: 50vw;
+            height: 5vh;
+            border-radius: 10px;
+            border: none;
+            
+        }
+        .Поиск:hover{
+            border: none;
+        }
+        .Поиск:focus{
+            border: none;
+            outline: none;
+        }
+        .poisk{
+            display: flex;
+            align-items: center;
+            border-radius: 10px;
+            background-color: rgb(209, 209, 208);
+            display: flex;
+            justify-content: center;
+            width: 60vw;
+            height: 5vh;
+        }
+        .ppp{
+            width: 100vw;
+            height: 5vh;
+            display: flex;
+            align-items: center;
+              justify-content: center;
+        }
+
+        .yandex{
+            width: 6vw;
+            height: 5vh;
+               cursor:pointer;
+        }
+        .micro{
+            width: 2vw;
+            height: 4vh;
+            cursor:pointer;
+        }
+        .camera{
+            width: 2vw;
+            height: 4vh;
+            cursor:pointer
+        }
+
+                    .reclama {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+               
+            }
+
+            #ads img {
+                width: 200px;
+                height: 200px;
+               
+            }
+            .result div{
+                display: flex;
+                flex-direction:row ;
+
+
+            }
+
+
+            .burger1{
+                position: absolute;
+                z-index: 1;
+                width: 15vw;
+                height: 80vh;
+                background-color: rgba(100,100, 100, 0.5);
+                right: 3vw;
+                top: 1vh;
+                border-radius: 10px;
+
+
+
+            }
+
+            .ppoisk{
+                position: absolute;
+                top: 2vh;
+                left: 50%;
+                transform: translateX(-50%);
+}
+
+.h{
+    display: none;
+}
+
+                
+
+    </style>
+</head>
+
+
+<body>
+    <div class="main"> 
+     <div class="herd">
+     <div class="iner_top" id="Установите_Яндекс"> 
+        <img src="https://th.bing.com/th/id/R.a863d09d5455fb5156b802057e6a9dbf?rik=GkB3OH9YvGGB%2bA&pid=ImgRaw&r=0">
+        <p>Установите Яндекс</p>
+     </div>
+     <div class="iner_top" id="ярлык_клевер">
+        <img src="https://cdn.icon-icons.com/icons2/3252/PNG/512/grid_regular_icon_205253.png">
+     </div>
+     <div class="iner_top" id="ярлык_плюс">
+        <img src="https://avatars.mds.yandex.net/i?id=f8fce2d8dec207f7ae2847a0eefe721310d907c7-10963969-images-thumbs&n=13">
+     </div>
+     <div class="iner_top" id="сердечко">
+        <img src="https://i.pinimg.com/75x75_RS/d3/a5/1d/d3a51ded758b27460c5fac84f2b5e8ee.jpg">
+     </div>
+     <div class="iner_top" id="вход">
+        <img src="https://avatars.mds.yandex.net/i?id=3bcb0cf076e1bf00181476f83c100630_sr-5419253-images-thumbs&n=13">
+     </div>
+     <div class="iner_top" id="бургер">
+        <img src="https://avatars.mds.yandex.net/i?id=2ffc1ff4972220297437fefbf733586f_l-10100414-images-thumbs&n=13">
+     </div>
+     </div>
+     <div class = "catalog">
+        <div class="iner_catalog" id="Алиса">
+            <img src=img/Алиса.png>
+        </div>
+        <div class="iner_catalog" id="Квартиры">
+            <img src=img/Квартиры.png>
+        </div>
+        <div class="iner_catalog" id="Услуги">
+            <img src=img/Услуги.png>
+        </div>
+        <div class="iner_catalog" id="Финансы">
+            <img src=img/Финансы.png>
+        </div>
+        <div class="iner_catalog" id="Товары">
+            <img src=img/Товары.png>
+        </div>
+        <div class="iner_catalog" id="Медицина">
+            <img src=img/Медицина.png>
+        </div>
+        </div>
+    <div class="ppp">
+        
+     <div class= "poisk">
+        <div class="yandex">
+            <img src=img/яндекс.png>
+        </div>
+     <input placeholder="Найдется всё" class="Поиск" type="text">
+      <div class="micro">
+        <img src="img/micro.PNG" >
+      </div>
+        <div class="camera">
+            <img src="img/camera.PNG" alt="">
+        </div>
+    </div>
+     </div>
+    
+  <div class="reclama">
+    <button id="scrit">Скрыть рекламу</button>
+
+    <div id="ads">
+
+    </div>
+</div>
+        
+    </div>
+ 
+</div>
+    <div class="result">
+        <div class="text">
+        
+        </div>
+    </div>
+    </div>
+    <script>
+                let recsil = ["https://avatars.mds.yandex.net/i?id=a5f3ff4eca03edc522983a9b5d0e8b29_l-10471168-images-thumbs&n=13","https://www.synapse-studio.ru/sites/default/files/inline-images/add335a8d3da9de276d2bfd766452a38-scaled.jpg","https://avatars.mds.yandex.net/i?id=1590879c487cb871059d67f75229d256_l-5232236-images-thumbs&n=13","https://avatars.mds.yandex.net/i?id=d77e1e5491a12914be4e5db30994cbe3_l-4628448-images-thumbs&n=13","https://vladivostok.led-advert.ru/assets/images/1-naruzhnaya-reklama/promoakcii/promoakciya.-foto-1.jpeg"]
+
+        let alice = document.getElementById("Алиса")
+       document.getElementById("Алиса").addEventListener("click", function() {
+  window.location.href = "https://alice.yandex.ru/?utm_source=yandex&utm_campaign=home_web&utm_medium=interface";
+});
+let cvartir = document.getElementById("Квартиры")
+       document.getElementById("Квартиры").addEventListener("click", function() {
+  window.location.href = "https://yandex.ru/realty/moskva_i_moskovskaya_oblast/kupit/kvartira?lr=213&utm_campaign=home_web&utm_content=realty&utm_source=subclasses_realty";
+});
+let uslugi = document.getElementById("Услуги")
+       document.getElementById("Услуги").addEventListener("click", function() {
+  window.location.href = "https://yandex.ru/services?utm_source=subclasses_product&utm_content=services&utm_campaign=home_web";
+});
+let finans = document.getElementById("Финансы")
+       document.getElementById("Финансы").addEventListener("click", function() {
+  window.location.href = "https://yandex.ru/finance/?utm_source=subclasses_product&utm_content=fin_5&utm_campaign=home_web&pers_suggest=0";
+});
+let tovari = document.getElementById("Товары")
+       document.getElementById("Товары").addEventListener("click", function() {
+  window.location.href = "https://yandex.ru/products?utm_source=subclasses_product&utm_content=ecom&utm_campaign=home_web&pers_suggest=0";
+        });
+        let medicina = document.getElementById("Медицина")
+       document.getElementById("Медицина").addEventListener("click", function() {
+  window.location.href = "https://yandex.ru/medicine?utm_source=subclasses_product&utm_content=med_doc&utm_campaign=home_web&pers_suggest=0";
+
+
+
+        });
+//         let yandex1 = document.querySelector(".yandex")
+//        document.getElementById(".yandex").addEventListener("click", function() {
+//   window.location.href = "https://ya.ru/";
+//         });
+
+let plus = document.querySelector("#ярлык_плюс")
+        console.log(plus)
+        plus.addEventListener("click",function(){
+            window.location = "https://plus.yandex.ru/?service_name=yaru&utm_source=yaru&utm_medium=shildik_noplus&utm_campaign=default"
+        });
+
+let vhod = document.querySelector("#вход")
+vhod.addEventListener("click",function(){
+            window.location = "https://passport.yandex.ru/pwl-yandex/auth/add?retpath=https%3A%2F%2Fsso.passport.yandex.ru%2Fpush%3Fretpath%3Dhttps%253A%252F%252Fya.ru%252F%253Fclid%253D6035465-102%2526win%253D733%26uuid%3Da224a2fa-3aa4-4a2f-a7b2-08974edf1029&msid=1778783113887585-6107577591109789382-balancer-l7leveler-kubr-yp-sas-34-BAL&origin=home_yaru_desktop_new&cause=auth&process_uuid=0c0e961f-445f-47d6-a9c0-ca5a9ea7f475"
+        });
+        let body = document.querySelector("body")
+        let burger = document.querySelector("#бургер")
+        burger.addEventListener("click",function(){
+            console.log(12)
+                    let vhod1 = document.createElement("div")
+                    let poshta = document.createElement("div")
+                    let disk = document.createElement("div")
+                    let pod_plus = document.createElement("div")
+                    let otzivi = document.createElement("div")
+                    let vid = document.createElement("div")
+                    let nastroik = document.createElement("div")
+                    let spravka = document.createElement("div")
+                    let obr_sviz = document.createElement("div")
+
+                    let burger1 = document.createElement("div")
+                    body.appendChild(burger1)
+                burger1.classList.add("burger1")
+                burger1.appendChild(vhod1)
+                burger1.appendChild(disk)
+                burger1.appendChild(pod_plus)
+                burger1.appendChild(otzivi)
+                burger1.appendChild(vid)
+                burger1.appendChild(nastroik)
+                burger1.appendChild(spravka)
+                burger1.appendChild(obr_sviz)
+                
+                poshta.addEventListener("click",function(){
+                    window.location = "https://360.yandex.ru/mail/"
+
+
+
+
+                })
+
+
+
+        })
+
+
+    
+
+
+
+//           let micro1  = document.getElementById("micro")
+//        document.getElementById("micro").addEventListener("click", function() {
+//   window.location.href = "https://yandex.ru/medicine?utm_source=subclasses_product&utm_content=med_doc&utm_campaign=home_web&pers_suggest=0";
+//         });
+        // let max = Math.random()*1+3
+        // let imput = document.querySelector(".Поиск")
+        // imput.addEventListener("keydown",function(clava){
+        //     if(clava.code=="Enter"){
+        //         let new1 = recsil[Math.floor(Math.random()*recsil.length)]
+        //         let reclama= document.querySelector(".reclama")
+        //      let img = document.createElement("img")
+        //      console.log(new1)
+        //      console.log(Math.floor(Math.random()*2+3))
+        //      for(let x = 0 ;x<Math.floor(Math.random()*2+3);x++){
+        //         console.log(x)
+        //         let img1 = document.createElement("img")
+        //          img1.src = new1
+        //         ads.appendChild(img1)
+        //      img1.style.width = "200px"
+        //     img1.style.height = "200px"
+        //      }
+
+        //      for(let x=0;x<max;x++){
+        //         let img1 = document.createElement("img")
+        //           img1.src = "https://avatars.mds.yandex.net/i?id=a5f3ff4eca03edc522983a9b5d0e8b29_l-10471168-images-thumbs&n=13"
+        //           let img2 = document.createElement("img")
+        //           img2.src = Math.random()*1+3  
+        //             ads.appendChild(img2)
+
+
+
+
+        //      }
+//                 console.log(clava)
+//                 fetch("https://www.googleapis.com/books/v1/volumes?q=название")
+//                 .then(function(info){
+//                     return info.json()
+
+//                 })
+//                 .then(function(info){
+//                     console.log(info.items[0].volumeInfo.imageLinks.smallThumbnail)
+//                 })
+      
+
+//     let btn = document.getElementById("B")
+// let ads = document.getElementById("ads")
+// let mas = ["AR","AT","AY"]
+// // btn.addEventListener("click", function () {
+//     fetch(`https://www.googleapis.com/books/v1/volumes?q=${mas[Math.floor(Math.random()*mas.length)]}`)
+//         .then(function (info) {
+//             return info.json()
+
+//         })
+//         .then(function (info) {
+//             // let img = document.createElement("img")
+//             // // img.src = info[0].url
+//             // ads.appendChild(img);
+        //    let back = info.items[0].volumeInfo.imageLinks.smallThumbnail
+
+        
+            //  let reclama= document.querySelector(".reclama")
+            //  let img = document.createElement("img")
+            //  console.log(Math.floor(Math.random()*2+3))
+            //  for(let x = 0 ;x<Math.floor(Math.random()*2+3);x++){
+            //     console.log(x)
+            //     let img1 = document.createElement("img")
+            //      img1.src = new1
+            //     ads.appendChild(img1)
+            //  img1.style.width = "200px"
+            // img1.style.height = "200px"
+            //  }
+
+let recla
+
+   let scrit = document.getElementById("scrit")
+
+   let max = Math.random()*1+3
+        let imput = document.querySelector(".Поиск")
+        imput.addEventListener("keydown",function(clava){
+            if(clava.code=="Enter"){
+                
+                let new1 = recsil[Math.floor(Math.random()*recsil.length)]
+
+                let reclama= document.querySelector(".reclama")
+             let img = document.createElement("img")
+             console.log(new1)
+             console.log(Math.floor(Math.random()*2+3))
+             for(let x = 0 ;x<Math.floor(Math.random()*2+3);x++){
+                console.log(x)
+                let img1 = document.createElement("img")
+                 img1.src = new1
+          
+    
+                result.appendChild(img1)
+             img1.style.width = "200px"
+            img1.style.height = "200px"
+             }
+            }
+        })
+             
+            
+
+             
+ let ads = document.getElementById("ads")
+let new2 = recsil[Math.floor(Math.random()*recsil.length)]
+ for(let x = 0 ;x<Math.floor(Math.random()*2+3);x++){
+                      
+ let img1 = document.createElement("img")
+                 img1.src = new2
+                console.log(1)
+    
+                ads.appendChild(img1)
+             img1.style.width = "200px"
+            img1.style.height = "200px"
+             }
+            
+
+
+
+ 
+ 
+// scrit.addEventListener("click", function () {
+
+   
+
+//     ads.style.display = "none"
+
+// })
+
+
+    
+// })
+let text = document.querySelector(".text")
+let result = document.querySelector(".result")
+let poisk = document.querySelector(".Поиск")
+    poisk.addEventListener("keydown",function(enter){
+        if(enter.key == "Enter"){
+            console.log(1)
+             let poisk1 = poisk.value 
+            fetch("https://www.googleapis.com/books/v1/volumes?q="+poisk1)
+                .then(function(info){
+                    return info.json()
+
+                })
+                .then(function (info){
+
+           let back = info.items[0].volumeInfo.imageLinks.smallThumbnail
+                    let div123 = document.createElement("div")
+                    let par = document.createElement("p")
+                    
+                let img1 = document.createElement("img")
+                img1.src = 
+                result.appendChild(div123)
+                div123.appendChild(img1)
+                div123.appendChild(par)
+                par.innerText = info.items[0].volumeInfo.title
+             img1.style.width = "200px"
+            img1.style.height = "200px"
+            })
+                
+        }
+        })
+
+        
+
+
+        let knop = document.getElementById("scrit")
+let rekl = document.getElementById("ads")
+
+knop.addEventListener("click", function () {
+    rekl.style.display = "none"
+})
+
+let poiskBlock = document.querySelector(".ppp")
+let catalogBlock = document.querySelector(".catalog")
+let reklamaBlock = document.querySelector(".reclama")
+let herdBlock = document.querySelector(".herd")
+
+poisk.addEventListener("keydown", function(enter){
+
+    if(enter.key == "Enter"){
+
+        poiskBlock.classList.add("ppoisk")
+
+        catalogBlock.classList.add("h")
+        reklamaBlock.classList.add("h")
+        herdBlock.classList.add("h")
+
+
+    }
+
+})
+
+
+  
+    </script>
+ 
+
+</body>
+</html>

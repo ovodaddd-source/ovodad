@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // let n = new Date(1000*60*60*24)
+        // console.log(n)
+        // let n2 = new Date("2020-02-02")
+        // console.log(n2)
+
+        // // let n1 = prompt()
+        // // let n5 = n1.split(" ").join("-")
+        // // console.log(new Date(n5))
+
+        // let n3 = new Date(2020,2,2)
+        // console.log(n3)
+
+        // let n9 = new Date()
+        // console.log(n9.getFullYear())
+
+        // let z = setInterval(() => {
+        //     console.log(new Date().getHours(),new Date().getHours(),new Date().getMinutes(),new Date().getSeconds())
+        //     if(new Date().getMinutes()==54){
+        //         clearInterval(z)
+        //     }
+        // }, 1000);
+
+        // let start = new Date()
+        // for(let i = 0;i<1000000;i++){
+        //     let n = i*i*i
+
+        // }
+        // let fullminut = 60
+        // let fullHours = 24
+        // let n10 = new Date().getHours()
+        // let n11 = new Date().getMinutes()
+        //     console.log(fullHours-n10-1,fullminut-n11)
+
+
+        
+        // let end = new Date()
+        // console.log(end-start)
+
+        // zadanie 1
+
+        // let currentDate = new Date()
+        // console.log(currentDate)
+
+        // zadanie 2
+
+        // let s = new Date()
+
+        // console.log(s.getFullYear())
+        // console.log(s.getMonth()+1)
+        // console.log(s.getDate())
+
+        // zadanie 3
+        // let t = new Date()
+
+        // console.log( t.getHours())
+        // console.log(t.getMinutes())
+        // console.log(t.getSeconds())
+
+        // zadanie 4 
+
+        // let z = new Date()
+        // let hours = z.getHours()
+        // let minutes = z.getMinutes()
+        // let seconds = z.getSeconds()
+        // console.log(`${hours}:${minutes}:${seconds}`)
+
+        // zadanie 5
+
+        // let p = new Date()
+        // let hours = p.getHours()
+
+        // if (hours < 12) {
+        // console.log("Доброе утро")
+        // } 
+        // else if (hours > 12) {
+        // console.log("Добрый день")
+        // } 
+        // else if(hours < 18) {
+        // console.log("Добрый вечер")
+        // }
+
+        
+            let z = setInterval(() => {
+            let sss = new Date()
+            let hours = sss.getHours()
+            let minutes = sss.getMinutes()
+            let seconds = sss.getSeconds()
+            if (seconds<10){
+                seconds = "0" + seconds
+            }
+            if (hours<10){
+                hours = "0"+ hours 
+            }
+            if (minutes<10){
+                minutes = "0" + minutes
+            }
+            console.log(hours,minutes,seconds)
+            }, 1000)
+            
+        
+                    
+
+
+
+
+
+
+    </script>
+</body>
+</html>

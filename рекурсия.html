@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // function 
+        // sss(a,b){
+        //     let a1=a
+        //     for(let x = 1;x<b;x++){
+        //         a = a*a1
+        //     }
+        //     console.log(a)
+        //     return a
+        // }
+        // console.log(sss(2,5))
+
+        // function zzz(a,b){
+        //     if(b==1){
+        //         return a
+        //     }
+        //     return a*zzz(a,b-1)
+        // }
+        // console.log(zzz(2,5))
+
+
+        
+        // function aaa(a,b){
+        //     let summa = 0
+        //     for(let y = a;y<b;y++){
+        //         summa = summa+y
+        //     }
+        //     return summa
+        // }
+        // console.log(aaa(10,20))
+
+        //zadanie 1
+
+    //     function sumTo(n) {
+    //         if (n === 1) {
+    //         return 1
+    //     }
+    //     return n + sumTo(n - 1)
+    // }
+
+    //     console.log(sumTo(5))
+
+    //zadanie 2
+
+    // let robux = [450,1200,80,3000,600,15]
+    // let y = robux.push(999)
+    // let z = robux.shift()
+    //  console.log("Теперь у нас игроки с таким количеством робуксов:", robux.join(", "))
+
+        // let user = {Name : {Vasy:20,
+        // Name:{Name:null}},
+        // Dima:20,
+        // Nikita:20}
+        // function nnn (a){
+        //      for(key in a){
+        //     if(typeof a[key]== "object"){
+        //         nnn(a[key])
+        //     }
+        //     console.log(a[key])
+        // }
+
+        // }
+        // nnn(user)
+
+//         let company = { 
+//   sales: [{name: 'John', salary: 1000}, {name: 'Alice', salary: 600 }],
+//   development: {
+//     sites: [{name: 'Peter', salary: 2000}, {name: 'Alex', salary: 1800 }],
+//     internals: [{name: 'Jack', salary: 1300}]
+//   }
+// }
+// let x = 0
+//     function zzz(n){
+//         for(key in n){
+//             if(typeof n[key]=="object"){
+//                 zzz(n[key])
+//             }
+//             if(typeof n[key]=="number"){
+
+            
+//             x = x+ n[key]
+//             }
+//         if(Array.isArray(n[key])){
+//             zzz(n[key])
+//         }
+//         }
+//         console.log(x)
+//     }
+//     console.log(zzz(company))
+
+
+// let s = ["Vasya","Dima",["nika","Olya"]]
+// let x = 0
+
+// function ddd(a){
+//     x= x +1
+//     for(key in a){
+//         if(Array.isArray(a[key])){
+//             ddd(a[key])
+//             console.log(1)
+//         }
+//         else{
+//             console.log(a[key]+x)
+//         }
+//     }
+//     return a
+// }
+// ddd(s)
+
+//zadanie 1
+
+// function sumArray(arr) {
+//   if (arr.length === 0) {
+//     return 0;
+//   }
+//   return arr[0] + sumArray(arr.slice(1));
+// }
+// console.log(sumArray([1, 2, 3, 4]))
+// console.log(sumArray([5, 10, 15]))
+// console.log(sumArray([]))
+
+//zadanie 2
+
+// let res = []
+
+// function flattenDeep(a) {
+//   for (let key in a) {
+//     if (Array.isArray(a[key])) {
+//       flattenDeep(a[key])
+//     } else {
+//       res.push(a[key])
+//     }
+//   }
+//   return res
+// }
+// console.log(flattenDeep([1, [2, 3], 4]))
+// console.log(flattenDeep([1, [2, [3, [4, 5]]], 6]))
+// console.log(flattenDeep([10, 20]))
+
+//zadanie 3
+
+// const data = {
+//   a: 1,
+//   b: { c: 2, d: 3 },
+//   e: 4,
+//   f: { g: 5, h: { i: 6 } }
+// }
+
+// let x = 0
+//     function zzz(n){
+//         for(key in n){
+//             if(typeof n[key]=="object"){
+//                 zzz(n[key])
+//             }
+//             if(typeof n[key]=="number"){
+
+            
+//             x = x+ n[key]
+//             }
+//         }
+//         console.log(x)
+//     }
+//     console.log(zzz(data))
+
+//zadanie 4
+// const user = {
+//   name: "Алекс",
+//   age: 25,
+//   address: {
+//     city: "Москва",
+//     street: {
+//       name: "Ленина",
+//       house: 10
+//     }
+//   }
+// }
+// function findByKey(obj, key) {
+//   if (typeof obj === "object") {
+//     if (key in obj) {
+//       return obj[key];
+//     }
+//     for (let k in obj) {
+//       if (typeof obj[k] === "object") {
+//         result = findByKey(obj[k], key)
+//         if (result !== undefined) {
+//           return result;
+//         }
+//       }
+//     }
+//   }
+//   return undefined;
+// }
+// console.log(findByKey(user, "house"))
+// console.log(findByKey(user, "name"))
+// console.log(findByKey(user, "phone"))
+
+// const data = {
+//  a: [1,2],
+//   b: { c: 2, d: 3 },
+//   e: 4,
+//   f: { g: 5, h: { i: 6 } }
+// }
+// function nnn(a){
+//     let x = 0
+//     for(let s in a){
+//         if(typeof a[s]=="number"){
+//             x=x+a[s]
+//         }
+//         if(typeof a[s]=="object"){
+//             x= x+nnn(a[s])
+
+//         }
+//         if(Array.isArray(a[s])){
+//             x=x+zzz(a[s])
+//         }
+
+//     }
+//     return x
+// }
+// function zzz(arr){
+//     let x = 0
+//     for(let key in arr){
+//          if(typeof arr[key]=="number"){
+//             x=x+arr[key]
+//         }
+//         if(typeof arr[key]=="object"){
+//             x= x+nnn(arr[key])
+
+//         }
+//         if(Array.isArray(arr[key])){
+//             x=x+zzz(arr[key])
+//         }
+//     }
+//     return x
+// }
+// console.log(nnn(data))
+// let x = 0
+// function mmm(a,r,b){
+//     return  a+r+b
+// }
+// console.log(mmm(2,3,4))
+// function mm2(...a){
+//     let x = 0
+//     for(let key in a){
+//         x=x+ a[key]
+//     }
+//     return x
+// }
+// console.log(mm2(2,3,4))
+
+// let user = {Name : 20,
+     
+//         Dima:21,
+//         Nikita:22}
+// let fff = []
+// function lll(a){
+//     for(let key in a){
+//         if(typeof a[key]=="number"){
+//             fff.push(a[key])
+//         }
+//     }
+// }
+// lll(user)
+// console.log(fff)
+
+
+// let z = [...Object.values(user)]
+// console.log(z)
+
+// let zzz = [1,2,3]
+// console.log(...zzz)
+// let[a,b,c] = zzz
+// console.log(b)
+// let x ={Name:"Vasya",Age:10}
+// let{Name,Age} = x
+// console.log(Name)
+
+
+//zadanie 1 
+// function flatten(a) {
+//   let result = []
+
+//   for (let item of a) {
+//     if (Array.isArray(item)) {
+//       result = [...result, ...flatten(item)]
+//     } else {
+//       result = [...result, item]
+//     }
+//   }
+
+//   return result
+// }
+// let fflatten=([1, [2, [3, 4], 5], 6])
+// console.log(fflatten)
+
+// function flatten(arr) {
+//   let result = [];
+
+//   for (let item of arr) {
+//     if (Array.isArray(item)) {
+//       result = [...result, ...flatten(item)]
+//     } else {
+//       result = [...result, item]
+//     }
+//   }
+
+//   return result
+// }
+
+// let res = flatten([1, [2, [3, 4], 5], 6])
+
+// console.log(res)
+
+//zadanie 2
+// let z = {Name:"Vasya",Street:{Age:11},lang:["Russian","English","Germany"]}
+// let z2 = {Name:"Vasya",Street:{Age:10},lang:["Italy","Spain","Island"]}
+
+// function prov(target,source){
+//     let z3 = {}
+//     for(key in target){
+//         if(typeof target[Key]=="number"&&typeof source[key]=="number"){
+//             z3[key]=target[key]+source[key]
+//         }
+//         if(Array.isArray(target[key])&&Array.isArray(source[key])){
+//             z[key] =[...target[key],...source[key]]
+//         }
+//          if(typeof target[key]=="object"&&typeof source[key]=="object"){
+//             prov(target[key],source[key])
+//     } 
+// }
+// }
+
+// function d (target,source){
+//     if(typeof target=="object"&&typeof source=="object"){
+//         let z = {...target}
+//     }
+//     for (key in source){
+//         let znachsource = source[key]
+//         let znachtarget = target[key]
+//         if(Array.isArray(znachtarget)&&Array.isArray(znachsource)){
+//             z[key] =[...znachtarget,...znachsource]
+//         }
+//         if(isobject(znachtarget)&&isobject(znachsource)){
+//             z[key] = d(znachsource,znachtarget)
+//         }
+
+//     }
+    
+// }
+// function isobject (object){
+//     return object&&typeof object=="object"&&Array.isArray (object)
+    
+
+
+
+// }
+
+//zadanie 3
+// function range(start, end) {
+//   if (start > end){
+//     return []
+//   } 
+//   return [start, ...range(start + 1, end)]
+// }
+// let t = range(1, 5)
+// console.log(t)
+// function sumRanges(...arrays) {
+//  let a = [].concat(...arrays)
+
+//   function sum(arr) {
+//     if (arr.length === 0) return 0
+//     return arr[0] + sum(arr.slice(1))
+//   }
+
+//   return sum(a)
+// }
+// console.log(sumRanges(range(1, 3), range(4, 6)))
+
+
+//zadanie 1
+// let r = filterByType([1, "a", true, 2, "b"], "string")
+// function filterByType(arr, type) {
+//   var result = []
+
+//   for (var i in arr) {
+//     if (typeof arr[i] =="string") {
+//       result.push(arr[i])
+//     }
+//   }
+
+//   return result
+// }
+// console.log(r)
+
+//zadanie 2
+
+// let fruits = ["apple", "banana", "apple", "orange", "banana", "apple"]
+// let c = {}
+
+// function countOccurrences(arr) {
+//   for (let i in arr) {      
+//     let el = arr[i]     
+//     if (c[el]) {      
+//       c[el]++
+//     } else {                  
+//       c[el] = 1
+//     }
+//   }
+  
+// }
+
+// let result = countOccurrences(fruits)
+// console.log(c)
+
+//zadanie 3
+// let res = union([1, 2, 3], [2, 3, 4])
+// function union(arr1, arr2) {
+//   let c = [...arr1, ...arr2]
+//   let u = {}
+//   let r = []
+
+//   for (let i in c) {
+//     let item = c[i]
+
+//     if (typeof u[item] === "undefined") {
+//       u[item] = true
+//       r.push(item)
+//     }
+//   }
+
+//   return r
+// }
+// console.log(res)
+
+
+// massiv = [1,2,3]
+// massiv2 = massiv.reduce(function(acc,item){
+//     acc.push(item) 
+//     return acc
+// },[]
+// )
+// console.log(massiv2)
+// let x = [1,[2,[3]]]
+// function deepFlatten(a){
+     
+//    let z = a.reduce(function(arr,item){
+//     if(Array.isArray(item)){
+//         arr.concat(deepFlatten(item))
+    
+//     }
+//     arr.push(item)
+// return arr
+//    },[])
+// }
+// const students = [
+//   { name: 'Анна', grade: 'A' },
+//   { name: 'Иван', grade: 'B' },
+//   { name: 'Мария', grade: 'A' },
+//   { name: 'Петр', grade: 'C' }
+// ]
+// function z (arr,callback){
+//     arr.reduce(function(acc,item){
+//         let key = item[callback]
+//         if(!acc[key]){
+//             acc[key] = []
+
+//         }
+//         acc[key].push(item)
+// //         return acc
+// //     },{})
+// // }
+
+
+// //zadanie 1
+
+// function deepFlatten(arr) {
+//   return arr.reduce((acc, item, index) => {
+//     if (Array.isArray(item)) {
+//       const flatItem = deepFlatten(item)
+//       for (const i in flatItem) {
+//         acc.push(flatItem[i])
+//       }
+//     } else {
+//       acc.push(item)
+//     }
+//     return acc
+//   }, [])
+// }
+// let x = [1, [2, [3, [4, 5]]], 6, [[7], 8]]
+// console.log(deepFlatten(x))
+
+
+// //zadanie 2
+
+// function groupBy(array, k) {
+//   return array.reduce(function(acc, item) {
+//     var key = k(item) 
+//     if (!acc[key]) {       
+//       acc[key] = []
+//     }
+//     acc[key].push(item)
+//     return acc
+//   }, {})
+// }
+// var students = [
+//   { name: 'Анна', grade: 'A' },
+//   { name: 'Иван', grade: 'B' },
+//   { name: 'Мария', grade: 'A' },
+//   { name: 'Петр', grade: 'C' }
+// ]
+// const grouped = groupBy(students, student => student.grade)
+
+// console.log(grouped)
+
+// //zadanie 3
+// function runningAverage(numbers) {
+//   var result = []
+//   var sum = 0
+//   for (var i in numbers) {  
+//     sum += numbers[i]
+//     result.push(sum / (Number(i) + 1))
+//   }
+//   return result
+// }
+// let d = [2, 4, 6, 8, 10]
+// let result = runningAverage(data)
+// console.log(result)
+
+// let students = [
+//   { name: 'Анна', grade: 'A' },
+//   { name: 'Иван', grade: 'B' },
+//   { name: 'Мария', grade: 'A' },
+//   { name: 'Петр', grade: 'C' }
+// ]
+// let x = []
+// // let[x2,y,b,c]= students
+// // x = x.concat(x2)
+// // x = x.concat(y)
+// // console.log(x)
+// // let xxx = students.reduce(function(acc,item,index){
+// //     acc[index] = item   
+// // return acc
+// // },[])
+// // console.log(xxx)
+// let yyy = students.forEach((element,index) => {
+//     x[index] = element
+//     })
+//     console.log(x)
+    
+//     let xxxx = ["a","b","c"]
+//     // let y = xxxx.(1,1)
+//     delete xxxx[1]
+//     console.log(xxxx)
+
+
+// //zadanie 1
+
+//cherez for in
+
+// let r = [1, 2, 3, 4]
+// let l = []
+
+// for (let i in r) {
+//   l.unshift(r[i])
+// }
+
+// console.log(l)
+
+
+// cherez reduce
+// let a = [1, 2, 3, 4]
+
+// let b = a.reduce((acc, item) => {
+//   return [item, ...a]
+// }, [])
+
+// console.log(b)
+
+
+//zadanie 2
+
+// let arr = [5, 10, 15]
+// let sum = 0
+
+// for (let key of arr) {
+//   sum =sum +key
+// }
+
+// console.log(sum)
+
+
+//zadanie 3
+
+// let  a = [1, 2, 3, 4]
+
+// let b = a.indexOf(3)> -1
+
+// console.log(b)
+
+//zdanie 4
+
+// let a = [1, 2, 3]
+// let r = []
+
+// for (let i in a) {
+//   r.push(a[i] * 2)
+// }
+
+// console.log(r)
+
+//zadanie 5
+
+// let g= [1, 2, 3, 4, 5, 6]
+// let n = []
+
+// for (let i in g) {
+//   if (g[i] % 2 === 0) {
+//     n.push(g[i])
+//   }
+// }
+
+// console.log(n)
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>

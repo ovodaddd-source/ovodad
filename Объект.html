@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // // in  прохододится по несколько ключей/параметров
+        // let qw = new Object({Name:"Вася",age:"18",city:"Москва"})
+        // for(let i in qw){ 
+        //     console.log(qw[i])
+        // }
+        // console.log(qw.Name)
+        // let wq = {Password:"adw123",ID:"1232"}
+        // wq.youp=function(){
+        //     console.log("Привет")
+        // }
+        // console.log(wq)
+        // wq.youp()
+        // let user= {Name:"Вася"}
+        // let user2 = {Name:"Петя"}
+        // function eru (object ){
+        //     console.log(object.Name)
+        // }
+        // eru(user)
+
+        // let user = {Vasy:19,Dima:20,Nikita:20}
+        // function yop(user1){
+        //     let result = 0
+        //     let people = 0
+
+        //     for(sew in user1){
+        //         people++
+        //         console.log(sew)
+        //        result = result + user1[sew]
+        
+
+        //     }
+        //     console.log(result/people)
+            
+        // }
+        //     yop(user)
+            
+        // // zadanie 1
+        //     let user = {
+        //      name: "Вася",
+        //      age: 18,
+        //      city: "Москва"
+        //         }
+        //     for(znach in user){
+        //         console.log(user[key])
+        //     }
+
+        // zadanie 2
+
+        
+        // let marks = {
+        //      math: 5,
+        //      russian: 4,
+        //      english: 3,
+        //     inomark:{x:3},
+        //     zada:function(){
+        //         console.log(this.math)
+
+
+        //     }
+        //     }
+        //     let marks2 = marks
+        //     let marks3 = {}
+        //     for (let i in marks2){
+        //         marks3[i] = marks2[i]
+        //     }
+        //     marks3.math = 4
+        //         marks3.zada()
+
+            // let user1 = {Name:"Вася",City:"Москва"}
+            // let user2 = {Name:"Петя",City:"Уфа"}
+            // let info = {Object1: {},Object2: {}}
+            // for(let key in user1){
+            //     info.Object1[key]=user1[key]
+
+            // }
+            // for(let key in user2){
+            //     info.Object2[key]=user2[key]
+                
+            // }
+            // console.log(info)
+
+            // let kalk = {
+            //     read: function(){
+            //         this.num1 = +prompt()
+            //         this.num2 = +prompt()
+            //         this.znak = prompt()
+            //         return this.znak
+            //     },
+            //         delen:function(){
+            //         console.log(this.num1/this.num2)
+            //         },
+
+            //            umn:function(){
+            //         console.log(this.num1*this.num2)
+            //         },
+            //         vishit:function(){
+            //         console.log(this.num1-this.num2)
+            //         },
+                    
+
+            //     suma:function (){
+            //         console.log(this.num1+this.num2)
+            //     }
+            // }
+            // let result = kalk.read()
+            //    if (result== "-"){
+            //     kalk.vishit()
+            //    }
+            //    else if(result=="+"){
+            //     kalk.suma()
+            //    }
+            //     else if(result=="/"){
+            //     kalk.delen()
+            //    }
+            //     else if(result=="*"){
+            //     kalk.umn()
+            //    }
+            //    else{
+            //     console.log("Неправильное действе")
+            //    }
+                
+            // console.log(marks3)
+            // marks3.russian = 10
+            // console.log(marks)
+            // let marks4 = Object.assign({},marks)
+            // console.log(marks4)
+            // marks4.inomark.x = 6
+            // console.log(marks4.inomark.x)
+
+        //     for(ocen in marks){
+        //         console.log(marks[ocen])
+            // }
+
+            // zadanie 3
+            // let peop = {
+            // name: "Вася"
+            // }
+            // function showName(user) {
+            // console.log(user.name)
+            // }
+
+
+            // showName(peop)
+
+            // zadanie 4
+            // let ages = {
+            // Ivan: 20,
+            // Oleg: 22,
+            // Max: 18
+            // }
+            // let sum = 0
+            // for (name in ages){
+            //     sum = sum + ages[name]
+            // }
+            // console.log(sum)
+
+
+            // zadanie 1
+
+            // let book = {
+            //      title: "Мастер и Маргарита",
+            //     author: "Михаил Булгаков",
+            //     pages: 500,
+            //     isRead: true,
+            //     info : function(){
+            //          console.log("Название:", this.title)
+            //         console.log("Автор:", this.author)
+            //         console.log("Страницы:", this.pages)
+            //         console.log("Прочитано:", this.isRead)
+
+    
+            //     }
+
+            // }
+            //     book.info()
+
+            // задание 2
+
+//           let studentMarks = {
+//             russian: 4,
+//             english: 3,
+//             obg: 5,
+
+//             bestSubject: function () {
+//                 let best = ""
+//                 let max = 0
+
+//             for (let key in this) {
+//             if (this[key] > max) {
+//                 max = this[key]
+//                 best = key
+//             }
+//             }
+
+//     console.log("Лучший предмет:", best, "Оценка:", max)
+//   }
+// }
+
+//     studentMarks.bestSubject()
+
+// задание 3
+        // let original = {
+        //     Name :"Дима",
+        //     details :{
+        //         age: "12",
+        //         city: "Москва"
+        //     }   
+
+        // }
+        // let shallowCopy = Object.assign({},original) 
+        // shallowCopy.details.age = 25
+        // shallowCopy.Name = "Вика"
+
+        // console.log(original.details.age)  
+        // console.log(shallowCopy.details.age)  
+        // console.log(shallowCopy.Name)
+        //  console.log(original.Name)
+
+        // задание 4
+     let advancedCalculator = {
+    num1: 0,
+    num2: 0,
+    operator: "",
+    history: "",
+
+    read: function() {
+        this.num1 = +prompt("Введите первое число:");
+        this.num2 = +prompt("Введите второе число:");
+        this.operator = prompt("Введите оператор (+, -, *, /, %):");
+    },
+
+    calculate: function() {
+        let result; 
+
+        if (this.operator == "+") {result = this.num1 + this.num2
+            this.history.plus= 1
+        }
+    
+        else if (this.operator == "-") {result = this.num1 - this.num2
+            this.history.minus= 1}
+        else if (this.operator == "*") {result = this.num1 * this.num2
+            this.history.umnoj= 1}
+        else if (this.operator == "/") {result = this.num1 / this.num2
+                this.history.del= 1}
+        
+        else result = "Неверный оператор";
+
+        console.log("Результат:", result);
+        },
+
+        history :{ 
+        
+    }
+        
+        
+       
+    }
+
+advancedCalculator.read();
+advancedCalculator.calculate(); 
+console.log(advancedCalculator.history)
+
+
+
+               
+
+ 
+        
+    
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+        
+
+
+
+    </script>
+    
+</body>
+</html>

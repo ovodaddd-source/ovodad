@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // let zad = ["Вася","Петя","Дима"]
+        // zad.push("Ника")
+        // zad.pop()
+        // zad.unshift(1,2,3)
+        // zad.shift()
+        
+        // let wer = [1,2,3]
+        // let result = zad.concat(wer)
+        // let perem = zad.slice(2,6)
+        // let perem2 = zad.splice(2,3)
+        // // console.log(perem)
+        // console.log(result)        
+        // console.log(zad)
+        // console.log(zad[key])
+        // for(let key in zad){
+        //     if(zad[key]=="Вася"){
+        //         continue
+        //     }
+        // else {
+        //     console.log(zad[key])
+        // }
+        // }
+        // console.log(perem2)
+        // console.log(zad)
+        // perem2.forEach(function(item,index){
+        //     console.log(item,index)
+        // })
+
+//  zadanie 1
+
+// let names = ["Вася","Дима","Оля","Ника","Петя"]
+// // console.log (names.length)
+// console.log(names.shift())
+// console.log(names.pop())
+
+// zadanie 2
+//  let names =["Вася","Дима"]
+//  names.push("Петя")
+//  let udal = names.pop()
+//  console.log(udal)
+
+//zadanie 3
+
+// let imen = ["Вася", "Петя", "Дима"]
+// imen.unshift(10, 20)
+// imen.shift()
+// console.log(imen)
+
+//zadanie 4
+
+// let num = []
+// for(let i=0;i<1000;i++){
+//     num.push(i)
+// }
+// console.log(num)
+// num.forEach(function(num) {
+//     if (num % 2 == 0) {
+//         console.log(num)
+//     }
+// })
+
+//zadanie 5
+// let chel = [7,1,9,5]
+// let chel2 = {}
+// let result = []
+// chel.forEach(function(item){
+//     chel2[`${item}`]=0
+// })
+// console.log(chel2)
+// for(let i in chel2){
+//     result.push(i)
+// }
+// console.log(result)
+
+//zadanie 6
+
+// let arr = [1, 2, 3, 4, 5, 6]
+// let z = []
+
+// for (let i in arr) {
+//   if (arr[i] > 3) {
+//     z.push(arr[i])
+//   }
+// }
+
+// console.log(z)
+
+// let mas = ["у","Г","Р","Г"]
+// console.log(mas.indexOf("Г"))
+// console.log(mas.lastIndexOf("Г"))
+// let mas2 = mas.map(function(item){
+//     return item+"!"
+// })
+// console.log(mas2)
+
+// let ob = [{Name:"Вася",id: 1},{Name:"Петя",id: 2},{Name:"Петя",id: 3}]
+// let vasya = ob.find(function(id){
+//     return id.id== 3
+// })
+// console.log(vasya)
+
+// let qw = ob.filter(function(item){
+//     return item.id>1
+// })
+// console.log(qw)
+
+// // zadanie 1
+
+// let letters = ["а", "б", "в", "г", "б", "д"]
+// console.log(letters.lastIndexOf("б"))
+// console.log(letters.lastIndexOf("ж"))
+
+// // zadanie 2
+// let nums = [1, 2, 3, 2, 4, 2, 5]
+// console.log(nums.lastIndexOf(2))
+
+// zadanie 3
+// let names = ["Вася", "Петя", "Маша"]
+// let newnames = names.map(function(item){
+//     return item+"!"
+// })
+// console.log(names)
+// console.log(newnames)
+
+// // zadanie 4
+// let numbers = [2, 4, 6, 8]
+// let newnumbers = numbers.map(function(item){
+//     return item*2
+// })
+// console.log(newnumbers)
+
+// zadanie 5
+// let users = [
+//   { name: "Аня", age: 18 },
+//   { name: "Оля", age: 22 },
+//   { name: "Катя", age: 25 }
+// ];
+
+// let newusers = users.find(function(user) {
+//   return user.age == 22;
+// });
+
+// console.log(newusers)
+
+// zadanie 6
+// let users = [
+//   { name: "Аня", age: 18 },
+//   { name: "Оля", age: 22 },
+//   { name: "Катя", age: 25 }
+// ];
+
+// let newusers = users.find(function(user) {
+//   return user.age == 22
+// });
+
+// console.log(newusers)
+//po drugomu
+
+// let users = [
+//   { name: "Аня", age: 30 },
+//   { name: "Оля", age: 10 },
+//   { name: "Катя", age: 29 }
+// ];
+
+// let newusers = users.find(function(user) {
+//   return user.age == 30
+// });
+
+// console.log(newusers)
+
+// zadanie 7
+// let arr = [3, 7, 1, 9, 4, 10]
+
+// let newarr = arr.filter(function(item) {
+//   return item > 5
+// })
+
+// console.log(newarr)
+
+// let ypu = ["a","b","c"]
+// ypu.reverse()
+// console.log(ypu)
+
+// let qwe = "Привет как дела"
+// let pr = qwe.split(" ")
+// console.log(pr.join("-"))  
+
+// let qq = prompt()
+// let zz = qq.split(" ")
+//     if (zz[1]== 8){
+//         alert("Правильно")
+//     } 
+
+// let mm = [1,2,3]
+// let result2 = mm.reduce(function(summa,item,index){return summa+item},0)
+// console.log(result2)
+
+// let result3 = mm.reduce(function(summa,item){
+//     if (item%2==0){
+//         summa.push(item)
+        
+//     }
+//     return summa
+// },[])
+// console.log(result3)
+// console.log(Array.isArray(mm[1]))
+
+// let prov =[1,2,3,5]
+// let prov2 = [6,7,8,9]
+// function l (a,b,c){
+//     let zad = a.filter(function(item){
+//        if (item>b&&item<c){
+//         return item
+//        }
+       
+//     })
+
+//     return zad
+
+// }
+// console.log (l(prov,3,8))
+// console.log (l(prov2,3,8))
+
+//zadanie 1
+
+// function isEven(num){
+//     return num%2== 0
+// }
+// console.log(isEven(2,1,3))
+
+//zadanie 2
+
+// function maxFromArray(arr){
+     
+// }
+//zadanie 3
+// function CountWords(str){
+//     let w = str.split(" ")
+//     let f = w.filter(function(item){
+//         return item !== ""
+//     }
+//     )}
+//     return f.reduce(function(sum){
+//         return sum+1
+//     },0)
+//     console.log(f)
+
+
+    //zadanie 4
+// let num = [5,9,10,18]
+// let f = num.filter(function (item){
+//     return item>10
+// })
+// console.log(f)
+
+// zadanie 5
+
+// let n = ["Привет","Как","ты"]
+// let t = n.reverse()
+// console.log(n)
+// console.log(t)
+
+// zadanie 6
+
+// let t = "JavaScript это круто"
+//  let nt = t.split(" ").join("-")
+//  console.log(nt)
+
+// //zadanie 7
+//  let n = [1,2,3,4]
+//     let s = n.reduce(function(i,d){
+//         return i+d
+//     },0)
+
+//     let q = [1,2,3,4]
+//     let m = q.reduce(function(i,d){
+//         return i*d
+//     },1)
+//     console.log(s)
+//     console.log(m)
+
+//zadanie 8
+// let num = [1,2,3,4,5,6,7]
+// let newnum = num.reduce(function(i,t){
+//     if(t%2!==0){
+//         i.push(t)
+//     }
+//     return i
+
+//     },[])
+
+//     console.log(newnum)
+
+// zadanie 9
+//   console.log(Array.isArray([1,2,3]))
+//   console.log(Array.isArray(1,2,3))
+// -------------------------------------------
+    // let q = [1,2,3,4]
+    // function fwe (masssiv){
+    //     let max = -Infinity
+    //     for(let n = 0;n<masssiv.length;n++){
+    //         if (masssiv[n]>max){
+    //             max=masssiv[n]
+    //         }
+    //     }
+    //     return max
+    // }
+    // console.log(fwe(q))
+    // alert(fwe(q))
+    // let qw = prompt()
+    // // function CountWords(str){
+    // //     let l = str.split(" ")
+    // //     return l.length
+    // // }
+    // // console.log(CountWords(qw))
+
+    // function CountWords(str){
+    //     let l = str.split(" ")
+    //     let m = 0
+    //     l.forEach(element => {
+    //         m=m+1
+    //     });
+    // //     // console.log(m)
+    // //     return m
+    // // }
+    // // console.log(CountWords(qw))
+
+    // let q = "a" 
+    // let z = 1
+    // function zaz(pop,qwe){
+    //     for(let m = qwe;m<10;m++){
+    //         console.log("Текущие значение",m)
+    //     }
+    //     return pop
+
+
+    // }
+    // (zaz(q,z))
+
+
+//     zadanie 1
+//     let numbers = [3,7,10]
+//     if (numbers.includes(7)){
+//         numbers.push (100)
+//     }
+//     console.log(numbers)
+// ===================================
+// zadanie 2
+// let fruits = ["apple", "banana", "orange", "kiwi"]
+// if (fruits.length>3){
+//     fruits.pop()
+// }
+// console.log(fruits)
+// console.log(fruits.length)
+
+
+
+// ===============================================
+
+
+// zadanie 3
+
+// let name = ["Vasya", "Petya"]
+// if (name[0]!== "Admin"){
+//     name.unshift("Admin")
+// }
+// console.log(name)
+// =================================================
+
+// zadanie 4
+// let colors = ["red", "green", "blue"]
+// if (colors.indexOf ("black"== -1)){
+//     colors.push("black")
+//     console.log("нет")
+// }
+//     console.log(colors)
+
+//======================================================
+
+// //zadanie 5
+// let animals = ["cat", "dog", "bird"]
+// if(animals.includes("dog")){
+//     console.log("Собака найдена")
+// }
+// else{
+//     console.log("Собаки нет")
+// }
+// ==================================================
+// zadanie 6
+
+// let jq = "html css js";
+// let css = jq.split(" ");
+// css.push("react");
+// let result = css.join(" ");
+// console.log(result);
+
+// function www (a,b){
+//     if(a>b){
+//         return a
+//     }
+//     else if (b>a){
+//         return b
+//     }
+// }
+// let zzz = (www(20,30))
+// console.log(zzz)
+// function qqq(a,b){
+//     if(typeof a=="string"){
+//         return b
+//     }
+//     else if (typeof b=="string"){
+//         return a
+//     }
+// }
+// console.log(qqq(12,"fww"))
+
+// let q = []
+// let z = prompt()
+
+// for(let p=z;z<2026;z++){
+//         if(z%4 == 0){
+//            q.push(z)
+//         }
+       
+        
+// }
+
+// console.log(q)
+// let ppp = []
+// let z = prompt()
+// let p = z.split("")
+// p.forEac
+//     else{
+//         ppp.push(element)
+//     }
+//     console.log(ppp)
+// })
+
+// let z = prompt()
+// console.log (z.toUpperCase())
+
+//zadanie 1
+
+// var vegetables = ['Капуста', 'Репа', 'Редиска', 'Морковка'];
+// var ll = vegetables.join(",")
+// console.log(ll)
+
+// zadanie 2
+
+// var arr = ["php", "php", "css", "css",
+//   "script", "script", "html", "html", "java"
+// ];
+// function removeDuplicates(arr) {
+// let qqq = {}
+// for( var q = 0;q<arr.length;q++){
+//     qqq[arr[q]]= 0
+// }
+// console.log(qqq)
+// let ggg = []
+// for(yuo in qqq){
+// //     ggg.push(yuo)
+// // }
+// // console.log(ggg)
+
+// // let user ={Name:"Вася",Age:"10"}
+// // user.Name= "Василий"
+// // console.log(user.Name)
+// // for(a in user){
+// //     console.log(user[a])
+// // }
+// // console.log(user[Name])
+// // }
+// // removeDuplicates(arr)
+// // zadanie 4 
+// var array = [1,2,3,4,5,6,7,8,9];
+
+//  function getFirst(array, n) {
+//  if (!n) {
+//     return array[0];
+//   }
+
+// // //   if (n < 0) {
+// //     return array.slice(0, n);
+// //   }
+
+//   return array.slice(0, n);
+// }
+// // document.writeln(getFirst(array));    
+// // document.writeln(getFirst(array, 4)); 
+// document.writeln(getFirst(array,-3)); 
+
+
+
+// function qqq(array,n){
+//     let k = []
+//     for(let hh = 0;hh<n;hh++){
+//         k.push(array[hh])
+//     }
+//     console
+//     return k
+// }
+// console.log(qqq(array,3))
+
+
+// let nk = prompt()
+// let mk = nk.split(" ")
+// let lk = []
+// for(let g = 0;g<gfbd mk.length;g++){
+//     if(mk[g].length>3){
+//         lk.push(mk[g])
+//     }
+// }
+
+// zadanie 1
+
+// const numbers = [5, 12, 8, 20, 3, 15]
+// const aaa = numbers.filter(function(n){
+//     return n>10
+// })
+// const result = aaa.map(function(n){
+//     return n+1
+// })
+// console.log(result)
+
+// zadanie 2
+
+// const numbers = [1, 2, 3, 4]
+// const rrr = numbers.map(function(n){
+//     return n*n
+// })
+// const result = rrr.reduce(function(total,n){
+//     return total+n
+// },0)
+// console.log(result)
+
+// zadanie 3
+
+// const prices = [300, 100, 700, 200]
+// const hhh = prices.sort()
+// const lll = hhh.map(function(p){
+//     return "Цена:" + p
+// })
+// console.log(lll)
+
+//zadanie 4
+// const users = [ {name: "Иван", age: 17}, {name: "Анна", age: 25},
+// {name: "Олег", age: 30}]
+// const mmm = users.find(function(element){
+//     return element.age===25
+// })
+// const kkk = [mmm].map(function(element){
+//     return element.name.toUpperCase()
+// })
+// console.log(kkk)
+
+//zadanie 5
+// const numbers = [2, 4, 6, 8]
+// const qqq = numbers.reduce(function(a,n){
+//     a.push(n*3)
+//     return a
+// },[])
+// console.log(qqq)
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>

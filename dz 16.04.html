@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<style>
+#player {
+  width:40px;
+  height:40px;
+  background:blue;
+  position:absolute;
+  left:10px;
+  top:100px;
+}
+
+#finish {
+  width:60px;
+  height:60px;
+  background:green;
+  position:absolute;
+  right:20px;
+  top:100px;
+}
+.point {
+  width:50px;
+  height:50px;
+  background:orange;
+  position:absolute;
+}
+#p1 { left:150px; top:100px; }
+#p2 { left:300px; top:100px; }
+#p3 { left:450px; top:100px; }
+</style>
+</head>
+<body>
+    <div id="player"></div>
+    <div id="p1" class="point"></div>
+    <div id="p2" class="point"></div>
+    <div id="p3" class="point"></div>
+    <div id="finish"></div>
+    <script>
+        let player = document.getElementById("player")
+        let p1 = document.getElementById("p1")
+        let p2 = document.getElementById("p2")
+        let p3 = document.getElementById("p3")
+        let finish = document.getElementById("finish")
+        
+        let draging = false
+        let x = 0 
+        let y = 0
+        let stage = 0 
+        player.addEventListener("mousedown", (mousex) => {
+            draging = true
+            x = mousex.clientX - player.offsetLeft
+            y = mousex.clientY - player.offsetTop
+})
+    document.addEventListener("mousemove",function(proverka){
+        if(draging==true){
+            player.style.left = proverka.clientX-x+"px"
+            player.style.top = proverka.clientY-y+"px"
+          checkzone()
+
+        }
+
+    })
+    function checkzone (){
+        if(stage==0&&inside(player,p1)){
+            stage = 1
+            return
+
+        }
+         if(stage==1&&inside(player,p2)){
+            stage = 2
+            return
+
+         }
+            if(stage==1&&inside(player,p3)){
+            stage = 3
+            return
+            }
+            
+        if((stage== 0&&(inside(player,p2)||inside(player,p3)||inside(player,finish)))||(stage==1 &&(inside (player,p3))||(inside(player,finish)))||(stage==2 &&(inside(player.finish)))){
+            reset()
+        }
+    }
+    function inside(a,b){
+        let playerinfo = a.getBoundingClientRect()
+        let coorfin = b.getBoundingClientRect()
+    }
+    console.log(player.getBoundingClientRect())
+    let x = null 
+    let y = null 
+
+    function rest(){
+        if(x>y){
+            alert("")
+        }
+    }
+    </script>
+</body>
+</html>

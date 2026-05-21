@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.player {
+  width:40px;
+  height:40px;
+  background:blue;
+  position:absolute;
+  left:10px;
+  top:100px;
+}
+
+.finish {
+  width:60px;
+  height:60px;
+  background:green;
+  position:absolute;
+  right:20px;
+  top:100px;
+}
+.point {
+  width:50px;
+  height:50px;
+  background:orange;
+  position:absolute;
+}
+#p1 { left:150px; top:100px; }
+#p2 { left:300px; top:100px; }
+#p3 { left:450px; top:100px; }
+</style>
+</head>
+
+<body>
+
+<div id="player" class="player"></div>
+<div id="p1" class="point"></div>
+<div id="p2" class="point"></div>
+<div id="p3" class="point"></div>
+<div id="finish" class="finish"></div>
+
+<script>
+let p = document.getElementById("player")
+let f = document.getElementById("finish")
+
+let move = (e) => {
+  p.style.left = e.pageX + "px"
+  p.style.top = e.pageY + "px"
+}
+
+p.addEventListener("mousedown", () => {
+  document.addEventListener("mousemove", move)
+})
+
+document.addEventListener("mouseup", () => {
+  document.removeEventListener("mousemove", move)
+})
+
+f.addEventListener("mouseover", () => {
+  alert("Победа!")
+})
+let z = document.getElementById("player")
+let step = 0
+
+
+
+
+
+
+
+
+z.addEventListener("mousedown", () => {
+  document.addEventListener("mousemove", move)
+})
+
+document.addEventListener("mouseup", () => {
+  document.removeEventListener("mousemove", move)
+})
+
+document.getElementById("p1").addEventListener("mouseover", () => {
+  if (step === 0) step = 1
+  else reset()
+});
+
+document.getElementById("p2").addEventListener("mouseover", () => {
+  if (step === 1) step = 2
+  else reset()
+});
+
+document.getElementById("p3").addEventListener("mouseover", () => {
+  if (step === 2) step = 3
+  else reset()
+})
+
+document.getElementById("finish").addEventListener("mouseover", () => {
+  if (step === 3) {
+    alert("Победа!")
+  } else {
+    reset()
+  }
+})
+
+function check(){
+    p1.style.left
+}
+
+
+</script>
+
+</body>
+</html>
